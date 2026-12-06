@@ -1,1 +1,81 @@
-<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=privacy.html"><title>Wince</title><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a>
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d19">
+  <meta name="description" content="See subscriptions, free trials and pay-later instalments before they hit your balance. Explore Wince with an interactive sample week.">
+  <title>Wince | See it before it leaves</title>
+  <link rel="icon" href="assets/icon_dark.webp">
+  <link rel="preload" as="image" href="assets/renewals.jpg">
+  <link rel="stylesheet" href="wince.css">
+  <script src="wince.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="opening" id="top">
+  <header class="wrap mast">
+    <a class="brand" href="#top" aria-label="Wince home"><img src="assets/icon_dark.webp" width="38" height="38" alt="">Wince</a>
+    <nav aria-label="Main navigation"><a href="#week">Sample week</a><a href="#questions">Questions</a></nav>
+    <a class="contact" href="mailto:hello@trywince.app">Contact Wince</a>
+  </header>
+</div>
+<main id="main">
+  <div class="opening">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="intro">
+        <h1 id="hero-title">See it before<br>it leaves.</h1>
+        <p>Know when subscriptions renew, free trials end and instalments hit your balance.</p>
+        <a class="primary" href="#week">Try a sample week</a>
+      </div>
+      <figure class="sculpture">
+        <img id="sculpture-image" src="assets/renewals.jpg" alt="A polished chrome loop on a violet stage" width="960" height="1280">
+        <figcaption id="sculpture-caption" aria-live="polite">See recurring charges before they renew.</figcaption>
+      </figure>
+      <div class="gallery" role="group" aria-label="Explore Wince features" hidden>
+        <button type="button" data-scene="renewals" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12C9 8 7.5 6.8 5.7 6.8c-5.1 0-5.1 10.4 0 10.4 3.9 0 8.5-10.4 12.6-10.4 5.1 0 5.1 10.4 0 10.4-1.9 0-3.8-2.1-6.3-5.2Z"/></svg>Renewals</button>
+        <button type="button" data-scene="trials" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12M6 21h12M7.5 3v3c0 3 2.2 4 4.5 6-2.3 2-4.5 3-4.5 6v3M16.5 3v3c0 3-2.2 4-4.5 6 2.3 2 4.5 3 4.5 6v3"/></svg>Free trials</button>
+        <button type="button" data-scene="shortfalls" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.7 17a9 9 0 1 1 16.6 0M12 13l5-5M5 17h14"/></svg>Balance checks</button>
+      </div>
+    </section>
+  </div>
+<section class="week" id="week" aria-labelledby="week-title">
+  <div class="wrap week-grid">
+    <div class="week-copy">
+      <h2 id="week-title">One week.<br>Three payments.</h2>
+      <p>Start with £40 and follow three payments through the week. Pick a day to see what’s due and what’s left.</p>
+    </div>
+    <div class="forecast">
+      <div class="forecast-heading"><h3>Balance forecast</h3><span>Sample data</span></div>
+      <div class="readout" aria-live="polite" aria-atomic="true">
+        <div class="amount" id="balance">£40.00</div>
+        <p id="transaction">Monday, opening balance</p>
+      </div>
+      <div class="chart" aria-hidden="true">
+        <svg viewBox="0 0 600 104" preserveAspectRatio="none">
+          <line class="guide" x1="0" x2="600" y1="90" y2="90"/>
+          <path class="line-base" d="M8 10H105V32H300V42H490V94H592"/>
+          <path class="line-progress" id="progress" d="M8 10"/>
+          <circle id="point" cx="8" cy="10" r="4.5"/>
+        </svg>
+      </div>
+      <div class="days" role="group" aria-label="Choose a forecast day" hidden>
+        <button type="button" aria-pressed="true">Mon</button><button type="button" aria-pressed="false">Tue</button><button type="button" aria-pressed="false">Wed</button><button type="button" aria-pressed="false">Thu</button><button type="button" aria-pressed="false">Fri</button><button type="button" aria-pressed="false">Sat</button><button type="button" aria-pressed="false">Sun</button>
+      </div>
+      <noscript><p>Tuesday’s £10.99 music renewal leaves £29.01. Thursday’s £4.99 trial charge leaves £24.02. Saturday’s £26 instalment leaves a £1.98 shortfall.</p></noscript>
+    </div>
+  </div>
+</section>
+<section class="questions wrap" id="questions" aria-labelledby="questions-title">
+  <h2 id="questions-title">A few things<br>worth knowing.</h2>
+  <div class="answers">
+    <details open><summary>Do I need to connect a bank?</summary><p>You can enter payments and balances yourself. In the UK, you can also link a supported bank through TrueLayer for read-only access to balances and transactions.</p></details>
+    <details><summary>How do I track a free trial?</summary><p>Add the trial yourself or forward its confirmation email to your personal Wince address. Check the details and set a reminder before the first payment.</p></details>
+    <details><summary>What happens if I’m running short?</summary><p>Wince estimates your balance after upcoming payments and can alert you when an account may fall short.</p></details>
+    <details><summary>Can Wince cancel a subscription?</summary><p>Wince reminds you before a renewal. To cancel, use the merchant’s app or website.</p></details>
+  </div>
+</section>
+</main>
+<footer class="wrap foot"><a class="brand" href="#top" aria-label="Wince, back to top"><img src="assets/icon.webp" width="38" height="38" alt="">Wince</a><nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/mustaphi-dev/subscription-tracker">GitHub</a></nav></footer>
+</body>
+</html>
