@@ -1,1 +1,64 @@
-<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=privacy.html"><title>Wince</title><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a>
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f2">
+  <meta name="description" content="Wince tracks subscriptions, free trials and instalments. See what is already spoken for before the money leaves your account.">
+  <title>Wince | Know what’s due next</title>
+  <link rel="icon" href="assets/icon.webp">
+  <link rel="preload" as="font" type="font/woff" href="assets/bricolage-latin.woff" crossorigin>
+  <link rel="stylesheet" href="wince.css">
+  <script src="wince.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast" id="top"><div class="shell mast-inner">
+  <a class="wordmark" href="#top" aria-label="Wince home">wince<span>.</span></a>
+  <nav aria-label="Main navigation"><a href="#reminders">Trial reminders</a><a href="#questions">About the app</a></nav>
+  <a class="contact" href="mailto:hello@trywince.app">Contact Wince</a>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title"><div class="shell spread">
+  <div class="hero-copy">
+    <h1 id="hero-title">Know what’s<br>due next.</h1>
+    <p>Keep subscriptions, free trials and pay-later instalments on one schedule. Get a heads-up before the next charge.</p>
+    <a class="action" href="#reminders">See how reminders work</a>
+  </div>
+  <section class="agenda" aria-labelledby="agenda-title">
+    <div class="agenda-head"><h2 id="agenda-title">Upcoming</h2><span>Example schedule</span></div>
+    <div class="filters" role="group" aria-label="Filter example payments" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="trial" aria-pressed="false">Trials</button>
+      <button type="button" data-filter="renewal" aria-pressed="false">Renewals</button>
+      <button type="button" data-filter="instalment" aria-pressed="false">Pay later</button>
+    </div>
+    <ul class="events" aria-label="Example payments">
+      <li data-type="trial"><span class="tile plum"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.5"/><path d="m5 18 5-5 3 3 3-4 5 5"/></svg></span><div><strong>Photo editor</strong><small>Free trial ends</small></div><span class="due">Tomorrow</span></li>
+      <li data-type="renewal"><span class="tile mint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l11-2v12M9 9l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></svg></span><div><strong>Music plan</strong><small>Monthly renewal</small></div><span class="due">In 4 days</span></li>
+      <li data-type="instalment"><span class="tile sand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="4" height="8" rx="2"/><rect x="17" y="12" width="4" height="8" rx="2"/></svg></span><div><strong>Headphones</strong><small>Pay-later instalment</small></div><span class="due">In 8 days</span></li>
+    </ul>
+    <p class="sr-only" role="status" id="filter-status"></p>
+  </section>
+</div></section>
+<section class="reminders" id="reminders" aria-labelledby="reminder-title"><div class="shell">
+  <h2 id="reminder-title">From trial email to reminder.</h2>
+  <ol class="journey">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><h3>Forward the confirmation</h3><p>Send the trial email to your personal Wince address. You can also enter the details yourself.</p></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg><h3>Check the end date</h3><p>Review when the trial ends and what the service will charge afterwards.</p></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg><h3>Decide before it renews</h3><p>Wince reminds you while there’s still time to keep the service or cancel with the provider.</p></li>
+  </ol>
+</div></section>
+<section class="info" id="questions" aria-labelledby="about-title"><div class="shell info-inner">
+  <div><h2 id="about-title">Inside Wince.</h2><a class="text-link" href="mailto:hello@trywince.app">Ask a question</a></div>
+  <div class="answers">
+    <details open><summary>What can I track?</summary><p>Add recurring subscriptions, free trials and pay-later instalments. Wince lines them up against your balance and can warn you when a payment might leave you short.</p></details>
+    <details><summary>How do I add a trial?</summary><p>Enter the details yourself or forward the confirmation email to your personal Wince address. Check the details and set a reminder before the first charge.</p></details>
+    <details><summary>Do I need to connect my bank?</summary><p>You can enter balances and payments yourself. In the UK, you can also connect a supported bank through TrueLayer for read-only access to balances and transactions.</p></details>
+    <details><summary>Can Wince cancel a subscription?</summary><p>Wince reminds you before a renewal. To cancel, use the merchant’s app or website.</p></details>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="shell foot-inner"><a class="wordmark" href="#top" aria-label="Wince, back to top">wince<span>.</span></a><nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/mustaphi-dev/subscription-tracker">GitHub</a></nav></div></footer>
+</body>
+</html>
